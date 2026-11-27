@@ -1,0 +1,13 @@
+COMO GERAR O APK (sem instalar nada no PC)
+
+1. Crie conta gratuita em github.com e um repositório novo (ex.: geo360-app).
+2. Envie TODOS os arquivos desta pasta para o repositório
+   (Add file > Upload files; mantenha as pastas, inclusive .github).
+3. Aba "Actions" > "Build APK" > aguarde ~3-5 min até ficar verde.
+4. Clique na execução > em "Artifacts" baixe "geo360-apk" (zip) e extraia o app-debug.apk.
+5. Passe o APK para o celular, abra e permita "instalar de fontes desconhecidas".
+
+COMO USAR
+- Abra "Geo360 Goiânia", toque num ponto: o Google Maps deve abrir no local.
+- Se aparecer uma mensagem "Nao achei coordenadas...", me mande um print/texto dela.
+- Quando estiver funcionando, mude DEBUG para false em MainActivity.kt.
